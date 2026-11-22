@@ -431,7 +431,7 @@ async fn make_columns(
 
         let page_start = (*step / capacity) * capacity;
 
-        let total = cursor.total().unwrap();
+        let total = cursor.total().await.unwrap();
 
         left.push(page_start);
         right.push(total.min(page_start + capacity) - 1);
@@ -462,7 +462,7 @@ async fn make_columns(
 
                         Ok::<_, Error>(Some((
                             path.into_boxed_slice(),
-                            cursor.content().to_string(),
+                            cursor.value().read().await.content().to_string(),
                         )))
                     } else {
                         Ok(None)
@@ -487,7 +487,7 @@ async fn make_columns(
     }
 
     if skip == 0 {
-        let total = cursor.total().unwrap();
+        let total = cursor.total().await.unwrap();
 
         let cursors = (0..total.min(capacity))
             .into_iter()
@@ -506,7 +506,7 @@ async fn make_columns(
 
                         Ok::<_, Error>(Some((
                             path.into_boxed_slice(),
-                            cursor.content().to_string(),
+                            cursor.value().read().await.content().to_string(),
                         )))
                     } else {
                         Ok(None)

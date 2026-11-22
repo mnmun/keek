@@ -791,9 +791,9 @@ checksum = "bf36173d4167ed999940f804952e6b08197cae5ad5d572eb4db150ce8ad5d58f"
 
 [[package]]
 name = "lazy_json"
-version = "1.0.0"
+version = "2.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "59fc02523ea4946b60e39657dc6a58d3548dd58c1c6956f25ac19d659012f36f"
+checksum = "c462c9f9adf358743ce6558133cb773314bb0db6cbf87567d71535ca46eb9a99"
 dependencies = [
  "a_bc",
  "futures-lite",
@@ -808,12 +808,11 @@ checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 
 [[package]]
 name = "lazy_tree"
-version = "1.0.0"
+version = "2.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "097341758e3fb95edb296df3cb81450c24bac93ff36e34c6c6e259758e7ccd35"
+checksum = "fd2f5850bfc7c1cdd6406cd2d7fdbcbe00e1f1d9f143234d0544b321cdf12073"
 dependencies = [
  "async-trait",
- "document-features",
  "futures-lite",
  "getset",
  "tokio",
