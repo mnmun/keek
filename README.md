@@ -2,6 +2,8 @@
 
 A simple JSON file viewer with a terminal user interface, designed to handle large files. Select values in the viewer, and they will be printed to `stdout` when you exit.
 
+Used to select `flake.nix` inputs during manual rebuilds in [`catch`](https://www.link.mnmun.space/hrqB6TG).
+
 <p align="center"><img src="https://github.com/mnmun/keek/blob/main/assets/demo.gif?raw=true"></p>
 
 Run it with [`cargo`](https://doc.rust-lang.org/cargo/):
@@ -10,7 +12,7 @@ Run it with [`cargo`](https://doc.rust-lang.org/cargo/):
 cargo run --release <FILE>
 ```
 
-or with [`nix`](https://nixos.org/):
+or with [`nix`](https://nix.dev/):
 
 ```bash
 nix run github:mnmun/keek <FILE>
@@ -38,7 +40,7 @@ The `keek's` interface is built with the [`ratwrap`](https://github.com/mnmun/ra
 
 ## Comparison
 
-To evaluate `keek's` performance, I compared it with two similar programs, [`fx`](https://fx.wtf/) and [`jless`](https://jless.io/), which appeared near the top of DuckDuckGo results for ["terminal JSON viewer"](https://noai.duckduckgo.com/?q=terminal+JSON+viewers&noai=1&ia=web) search.
+To evaluate `keek's` performance, I compared it with two similar programs, [fx](https://fx.wtf/) and [jless](https://jless.io/), which appeared near the top of DuckDuckGo results for ["terminal JSON viewer"](https://noai.duckduckgo.com/?q=terminal+JSON+viewers&noai=1&ia=web) search.
 
 ### Memory consumption
 
